@@ -8,7 +8,7 @@ variables
 
 define 
     \* invariante olhando para o recurso compartilhado
-    FilaNaoEstourada == Len(fila) <= 2
+   \* FilaNaoEstourada == Len(fila) <= 2
     ExclusaoMutua == ~(pc["Produtor"] = "Produzir" /\ pc["Consumidor"] = "Consumir")
 end define;
 
@@ -19,11 +19,11 @@ variables itemLocal = 1;  \* essa memória só o produtor vai ver
 begin 
     EsperarProduzir:
         while TRUE do
-            await ~trava;
         PausarProduzir:
+            await ~trava;
             trava := TRUE;
         Produzir: 
-            if Len(fila) < 2 then
+            if TRUE  then
                 fila := Append(fila, itemLocal);
                 if itemLocal < 2 then 
                     itemLocal := itemLocal + 1;
@@ -45,8 +45,8 @@ variables itemConsumidor = 0;
 begin
     EsperarConsumir:
         while TRUE do 
-            await ~trava;
         PausaConsumir: 
+            await ~trava;
             trava := TRUE;
         Consumir:
             if Len(fila) > 0 then 
@@ -61,11 +61,10 @@ begin
 end process;
 
 end algorithm; *)
-\* BEGIN TRANSLATION (chksum(pcal) = "d4e7f9dd" /\ chksum(tla) = "7bdbea8b")
+\* BEGIN TRANSLATION (chksum(pcal) = "b8896565" /\ chksum(tla) = "37302d6")
 VARIABLES pc, fila, trava
 
 (* define statement *)
-FilaNaoEstourada == Len(fila) <= 2
 ExclusaoMutua == ~(pc["Produtor"] = "Produzir" /\ pc["Consumidor"] = "Consumir")
 
 VARIABLES itemLocal, itemConsumidor
@@ -85,17 +84,17 @@ Init == (* Global variables *)
                                         [] self = "Consumidor" -> "EsperarConsumir"]
 
 EsperarProduzir == /\ pc["Produtor"] = "EsperarProduzir"
-                   /\ ~trava
                    /\ pc' = [pc EXCEPT !["Produtor"] = "PausarProduzir"]
                    /\ UNCHANGED << fila, trava, itemLocal, itemConsumidor >>
 
 PausarProduzir == /\ pc["Produtor"] = "PausarProduzir"
+                  /\ ~trava
                   /\ trava' = TRUE
                   /\ pc' = [pc EXCEPT !["Produtor"] = "Produzir"]
                   /\ UNCHANGED << fila, itemLocal, itemConsumidor >>
 
 Produzir == /\ pc["Produtor"] = "Produzir"
-            /\ IF Len(fila) < 2
+            /\ IF TRUE
                   THEN /\ fila' = Append(fila, itemLocal)
                        /\ IF itemLocal < 2
                              THEN /\ itemLocal' = itemLocal + 1
@@ -114,11 +113,11 @@ Produtor == EsperarProduzir \/ PausarProduzir \/ Produzir
                \/ LiberarProduzir
 
 EsperarConsumir == /\ pc["Consumidor"] = "EsperarConsumir"
-                   /\ ~trava
                    /\ pc' = [pc EXCEPT !["Consumidor"] = "PausaConsumir"]
                    /\ UNCHANGED << fila, trava, itemLocal, itemConsumidor >>
 
 PausaConsumir == /\ pc["Consumidor"] = "PausaConsumir"
+                 /\ ~trava
                  /\ trava' = TRUE
                  /\ pc' = [pc EXCEPT !["Consumidor"] = "Consumir"]
                  /\ UNCHANGED << fila, itemLocal, itemConsumidor >>
