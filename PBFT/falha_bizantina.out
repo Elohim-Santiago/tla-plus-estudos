@@ -1,0 +1,383 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2026.12.13.190036 (rev: 5b5eae3)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 130 and seed 2139795630606883945 with 1 worker on 12 cores with 3493MB heap and 64MB offheap memory [pid: 13614] (Linux 7.0.0-44-generic amd64, Ubuntu 21.0.13.1 64bit, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /home/elohim/Documentos/apresentação - orientação/tla_demo/PBFT/falha_bizantina.tla
+Parsing file /tmp/tlc-15300160302096945542/Naturals.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-15300160302096945542/FiniteSets.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /tmp/tlc-15300160302096945542/_TLCTrace.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-15300160302096945542/Sequences.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-15300160302096945542/TLC.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-15300160302096945542/TLCExt.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file /tmp/tlc-15300160302096945542/Integers.tla (jar:file:/home/elohim/.vscode/extensions/tlaplus.vscode-ide-2026.12.140602/tools/tla2tools.jar!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module falha_bizantina
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module falha_bizantina
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2026-12-15 10:57:13)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2269:0 @!@!@
+Computed 2 initial states...
+@!@!@ENDMSG 2269 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 4 distinct states generated at 2026-12-15 10:57:13.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2193:0 @!@!@
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 2.1E-10
+  based on the actual fingerprints:  val = 8.2E-10
+@!@!@ENDMSG 2193 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2026-12-15 10:57:14 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<preparado line 79, col 10 to line 79, col 18 of module falha_bizantina>: 26
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<view line 73, col 34 to line 73, col 37 of module falha_bizantina>: 4
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<pc line 73, col 11 to line 73, col 12 of module falha_bizantina>: 84
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<commit line 73, col 26 to line 73, col 31 of module falha_bizantina>: 15
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<mensagens line 73, col 15 to line 73, col 23 of module falha_bizantina>: 9333
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 85, col 1 to line 85, col 4 of module falha_bizantina>: 4:4
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 12 to line 86, col 25 of module falha_bizantina: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 87, col 21 to line 87, col 44 of module falha_bizantina: 1:4
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 87, col 28 to line 87, col 30 of module falha_bizantina: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 88, col 12 to line 88, col 23 of module falha_bizantina: 1
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 90, col 24 to line 90, col 59 of module falha_bizantina: 4:12
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 90, col 34 to line 90, col 45 of module falha_bizantina: 4
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 91, col 12 to line 92, col 75 of module falha_bizantina: 4
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  |line 91, col 17 to line 92, col 75 of module falha_bizantina: 4:16
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 91, col 39 to line 92, col 74 of module falha_bizantina: 16
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 91, col 44 to line 91, col 81 of module falha_bizantina: 16
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 92, col 44 to line 92, col 74 of module falha_bizantina: 4
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 91, col 27 to line 91, col 33 of module falha_bizantina: 4
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Pre_prepare line 94, col 1 to line 94, col 17 of module falha_bizantina>: 58:10896
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 94, col 25 to line 94, col 48 of module falha_bizantina: 80280
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 94, col 25 to line 94, col 32 of module falha_bizantina: 70152
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 95, col 28 to line 95, col 47 of module falha_bizantina: 10128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 97, col 38 to line 97, col 125 of module falha_bizantina: 1536
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 97, col 52 to line 97, col 124 of module falha_bizantina: 1536
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 97, col 52 to line 97, col 60 of module falha_bizantina: 1536
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 97, col 69 to line 97, col 124 of module falha_bizantina: 1536:3024
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 97, col 70 to line 97, col 123 of module falha_bizantina: 1536
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 96, col 45 to line 96, col 51 of module falha_bizantina: 768
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 98, col 36 to line 98, col 39 of module falha_bizantina: 9360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 99, col 36 to line 99, col 54 of module falha_bizantina: 9360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 25 to line 100, col 61 of module falha_bizantina: 10896
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 101, col 25 to line 101, col 63 of module falha_bizantina: 10896
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Prepara line 103, col 1 to line 103, col 13 of module falha_bizantina>: 141:13704
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 103, col 21 to line 103, col 40 of module falha_bizantina: 82872
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 103, col 21 to line 103, col 28 of module falha_bizantina: 70152
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 26 to line 105, col 103 of module falha_bizantina: 41064
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 26 to line 105, col 89 of module falha_bizantina: 27360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 105, col 95 to line 105, col 103 of module falha_bizantina: 27360
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 26 to line 106, col 109 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 106, col 40 to line 106, col 108 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 106, col 40 to line 106, col 48 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 106, col 57 to line 106, col 108 of module falha_bizantina: 13704:27408
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 106, col 58 to line 106, col 107 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 107, col 26 to line 107, col 68 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 30 to line 104, col 36 of module falha_bizantina: 13680
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 108, col 21 to line 108, col 56 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 109, col 21 to line 109, col 48 of module falha_bizantina: 13704
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Commit line 111, col 1 to line 111, col 12 of module falha_bizantina>: 738:12192
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 111, col 20 to line 111, col 38 of module falha_bizantina: 82344
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 111, col 20 to line 111, col 27 of module falha_bizantina: 70152
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 112, col 20 to line 112, col 70 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 112, col 20 to line 112, col 59 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 77, col 24 to line 77, col 80 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 77, col 36 to line 77, col 79 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 77, col 54 to line 77, col 78 of module falha_bizantina: 131928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 77, col 54 to line 77, col 63 of module falha_bizantina: 131928
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 77, col 68 to line 77, col 78 of module falha_bizantina: 62844
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 77, col 43 to line 77, col 51 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 112, col 44 to line 112, col 58 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 112, col 64 to line 112, col 70 of module falha_bizantina: 19128
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 113, col 20 to line 113, col 116 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 113, col 34 to line 113, col 115 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 113, col 34 to line 113, col 42 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 113, col 51 to line 113, col 115 of module falha_bizantina: 12192:24384
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 113, col 52 to line 113, col 114 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 114, col 20 to line 114, col 56 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 115, col 20 to line 115, col 58 of module falha_bizantina: 12192
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Decidir line 117, col 1 to line 117, col 13 of module falha_bizantina>: 2925:10464
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 117, col 21 to line 117, col 40 of module falha_bizantina: 80616
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 117, col 21 to line 117, col 28 of module falha_bizantina: 70152
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 119, col 26 to line 119, col 61 of module falha_bizantina: 10464
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 119, col 26 to line 119, col 50 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 77, col 24 to line 77, col 80 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 77, col 36 to line 77, col 79 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 77, col 54 to line 77, col 78 of module falha_bizantina: 299328
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 77, col 54 to line 77, col 63 of module falha_bizantina: 299328
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||||line 77, col 68 to line 77, col 78 of module falha_bizantina: 106320
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||||line 77, col 43 to line 77, col 51 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 119, col 49 to line 119, col 49 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 119, col 55 to line 119, col 61 of module falha_bizantina: 33504
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 120, col 26 to line 120, col 62 of module falha_bizantina: 10464
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 118, col 30 to line 118, col 36 of module falha_bizantina: 16752
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 121, col 21 to line 121, col 54 of module falha_bizantina: 10464
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 122, col 21 to line 122, col 62 of module falha_bizantina: 10464
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<Ataque line 127, col 1 to line 127, col 12 of module falha_bizantina>: 19518:140304
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 127, col 20 to line 127, col 38 of module falha_bizantina: 46768
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 127, col 20 to line 127, col 27 of module falha_bizantina: 23384
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 130, col 24 to line 130, col 99 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 130, col 38 to line 130, col 98 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 130, col 38 to line 130, col 46 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  ||line 130, col 55 to line 130, col 98 of module falha_bizantina: 140304:280368
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 130, col 56 to line 130, col 97 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 129, col 31 to line 129, col 37 of module falha_bizantina: 70152
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 128, col 29 to line 128, col 63 of module falha_bizantina: 23384:93536
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 131, col 20 to line 131, col 55 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 132, col 20 to line 132, col 58 of module falha_bizantina: 140304
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<Consenso line 76, col 1 to line 76, col 8 of module falha_bizantina>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 76, col 13 to line 76, col 113 of module falha_bizantina: 23384
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 76, col 41 to line 76, col 113 of module falha_bizantina: 210456
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 76, col 41 to line 76, col 86 of module falha_bizantina: 210456
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 76, col 41 to line 76, col 61 of module falha_bizantina: 210456
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |||line 76, col 66 to line 76, col 86 of module falha_bizantina: 31392
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  ||line 76, col 91 to line 76, col 113 of module falha_bizantina: 18384
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 76, col 27 to line 76, col 38 of module falha_bizantina: 23384
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(19) at 2026-12-15 10:57:14: 187.564 states generated (6.686.773 s/min), 23.384 distinct states found (833.654 ds/min), 0 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+187564 states generated, 23384 distinct states found, 0 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 19.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2268:0 @!@!@
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 4).
+@!@!@ENDMSG 2268 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 1684ms at (2026-12-15 10:57:14)
+@!@!@ENDMSG 2186 @!@!@
